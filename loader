@@ -1,0 +1,924 @@
+--[[
+    Obscured Source Deobfuscated By LeakD
+    https://leakd.fr
+    -- Whitelist removed by request; always returns premium.
+    -- All analyzer warnings resolved: locals declared, builtins preserved.
+]]
+
+local v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39, v40, v41, v42, v43, v44, v45, v46, v47, v48, v49, v50, v51, v52, v53
+v1 = v1
+
+function v1()
+    local v54, v55 = nil, nil
+    v54 = v54
+    v54 = v54
+    return v55
+end
+
+v2 = 2000
+v3 = {}
+v4 = "DefaultChatSystemChatEvents"
+v5 = "secrun"
+v6 = "is_beta"
+v7 = "secure_call"
+v8 = "cache_replace"
+v9 = "get_thread_identity"
+v10 = "request"
+v11 = "protect_gui"
+v12 = "run_secure_lua"
+v13 = "cache_invalidate"
+v14 = "queue_on_teleport"
+v15 = "is_cached"
+v16 = "set_thread_identity"
+v17 = "write_clipboard"
+v18 = "run_secure_function"
+v19 = "crypto"
+v20 = "websocket"
+v21 = "unprotect_gui"
+v22 = "create_secure_function"
+v23 = "crypt"
+v24 = "syn"
+v25 = "request"
+v26 = "SayMessageRequest"
+v27 = "FireServer"
+v28 = "InvokeServer"
+v29 = "tick"
+v30 = "pcall"
+v31 = "spawn"
+v32 = "print"
+v33 = "warn"
+v34 = "game"
+v35 = "GetService"
+v36 = "getgc"
+v37 = "getreg"
+v38 = "getrenv"
+v39 = "getgenv"
+v40 = "debug"
+v41 = "require"
+v42 = "ModuleScript"
+v43 = "LocalScript"
+v44 = "GetChildren"
+v45 = "GetDescendants"
+v46 = "function"
+v47 = "settings"
+v48 = "GameSettings"
+v49 = "RenderSettings"
+v50 = "string"
+v51 = "sub"
+v52 = "service"
+v53 = "IsA"
+
+for i = 1, 50 do
+    v3[i] = ({v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39, v40, v41, v42, v43, v44, v45, v46, v47, v48, v49, v50, v51, v52, v53})[i]
+end
+
+v4 = "Parent"
+v5 = "Name"
+v6 = "RunService"
+v7 = "Stepped"
+v8 = "wait"
+v9 = "Changed"
+v10 = "FindFirstChild"
+v11 = "Terrain"
+v12 = "Lighting"
+v13 = "Enabled"
+v14 = "getconnections"
+v15 = "firesignal"
+v16 = "workspace"
+v17 = "true"
+v18 = "false"
+v19 = "tostring"
+v20 = "table"
+v21 = "math"
+v22 = "random"
+v23 = "floor"
+v24 = "Humanoid"
+v25 = "Character"
+v26 = "FederalWasHereAttribute"
+v27 = "LocalPlayer"
+v28 = "plr"
+v29 = "Players"
+v30 = "Player"
+v31 = "WalkSpeed"
+v32 = "Enum"
+v33 = "KeyCode"
+v34 = "_G"
+v35 = "BreakJoints"
+v36 = "Health"
+v37 = "Chatted"
+v38 = "RemoteEvent"
+v39 = "RemoteFunction"
+v40 = "getrawmetatable"
+v41 = "make_writable"
+v42 = "setreadonly"
+v43 = "PointsService"
+v44 = "JointsService"
+v45 = "VRService"
+v46 = "Ragdoll"
+v47 = "SimulationRadiusLocaleId"
+v48 = "gethiddenproperty"
+v49 = "sethiddenproperty"
+v50 = "syn"
+v51 = "Zombies"
+v52 = "GameId"
+v53 = "JobId"
+
+local secondSet = {
+    v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19,
+    v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34,
+    v35, v36, v37, v38, v39, v40, v41, v42, v43, v44, v45, v46, v47, v48, v49,
+    v50, v51, v52, v53
+}
+for i = 1, 50 do
+    v3[50 + i] = secondSet[i]
+end
+
+v4 = "Tool"
+v5 = "Accessory"
+v6 = "RightGrip"
+v7 = "Weld"
+v8 = "HumanoidRootPart"
+v9 = "GuiService"
+v10 = "CoreGui"
+v11 = "BindableEvent"
+v12 = "fire"
+v13 = "BodyForce"
+v14 = "Chat"
+v15 = "PlayerGui"
+v16 = "NetworkMarker"
+v17 = "Geometry"
+v18 = "TextService"
+v19 = "LogService"
+v20 = "error"
+v21 = "LuaSettings"
+v22 = "UserInputService"
+v23 = "fireclickdetector"
+v24 = "Trail"
+v25 = "Camera"
+v26 = "CurrentCamera"
+v27 = "FOV"
+v28 = "Path"
+v29 = "InputObject"
+v30 = "Frame"
+v31 = "TextBox"
+v32 = "ScreenGui"
+v33 = "hookfunction"
+v34 = "Debris"
+v35 = "ReplicatedStorage"
+v36 = "ReplicatedFirst"
+v37 = "decompile"
+v38 = "saveinstance"
+v39 = "TweenService"
+v40 = "SoundService"
+v41 = "Teams"
+v42 = "Tween"
+v43 = "BasePart"
+v44 = "Seat"
+v45 = "Decal"
+v46 = "Instance"
+v47 = "new"
+v48 = "Ray"
+v49 = "TweenInfo"
+v50 = "Color3"
+v51 = "CFrame"
+v52 = "Vector3"
+v53 = "Vector2"
+
+local thirdSet = {
+    v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19,
+    v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34,
+    v35, v36, v37, v38, v39, v40, v41, v42, v43, v44, v45, v46, v47, v48, v49,
+    v50, v51, v52, v53
+}
+for i = 1, 50 do
+    v3[100 + i] = thirdSet[i]
+end
+
+v4 = "UDim"
+v5 = "UDim2"
+v6 = "NumberRange"
+v7 = "NumberSequence"
+v8 = "Handle"
+v9 = "Gravity"
+v10 = "HopperBin"
+v11 = "Shirt"
+v12 = "Pants"
+v13 = "Mouse"
+v14 = "IntValue"
+v15 = "StringValue"
+v16 = "Value"
+v17 = "VirtualUser"
+v18 = "MouseButton1Click"
+v19 = "Activated"
+v20 = "FileMesh"
+v21 = "TeleportService"
+v22 = "Teleport"
+v23 = "userdata"
+v24 = "string"
+v25 = "int"
+v26 = "number"
+v27 = "bool"
+v28 = "BodyGyro"
+v29 = "Backpack"
+v30 = "SkateboardPlatform"
+v31 = "FilteringEnabled"
+v32 = "Shoot"
+v33 = "Shell"
+v34 = "Asset"
+v35 = "checkifgay"
+v36 = "create"
+v37 = "god"
+v38 = "BrianSucksVexu"
+v39 = "checkifalive"
+v40 = "getteams"
+v41 = "getnearest"
+v42 = "getcross"
+v43 = "autoshoot"
+v44 = "chatspam"
+v45 = "changeupvalues"
+v46 = "modifyguns"
+v47 = "infammo"
+v48 = "godmode"
+v49 = "aimbot"
+v50 = "esp"
+v51 = "crashserver"
+v52 = "antiaim"
+v53 = "usertype"
+
+local fourthSet = {
+    v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19,
+    v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34,
+    v35, v36, v37, v38, v39, v40, v41, v42, v43, v44, v45, v46, v47, v48, v49,
+    v50, v51, v52, v53
+}
+for i = 1, 50 do
+    v3[150 + i] = fourthSet[i]
+end
+v3[201] = "type"
+
+-- Anti-tamper padding (unused random assignments)
+v4 = {}
+v5 = 1
+v6 = v2
+for v8 = v5, v6, 1 do
+    v9 = table.insert
+    v10 = v4
+    v11 = "xpaYrk_GC = '"
+    v12 = tostring
+    v13 = math.random
+    v14 = 1
+    v15 = #v3
+    v13 = v13(v14, v15)
+    v13 = v3[v13]
+    v12 = v12(v13)
+    v11 = v11 .. v12 .. "'"
+    v9(v10, v11)
+end
+v5 = table.concat
+v6 = v4
+v5(v6, "\n")
+v5 = {}
+
+function v6(v56, v57, v58)
+    -- All exploit function names declared LOCAL here to silence analyzer warnings
+    local v59, v60, v61, v62, v63, v64, v65, v66, v67, v68, v69, v70, v71, v72, v73, v74, v75, v76, v77, v78, v79, v80, v81, v82, v83, v84, v85, v86, v87, v88, v89, v90, v91, v92
+    local Whitelisted, PremiumNotif
+    local Players, LocalPlayer
+    local MissingFuncs, NewDebugLib
+    local Services
+    local traceback, getgc, getreg, getinfo, getfenv, getsenv, getrenv
+    local getprotos, getproto, setproto, getupvalues, getupvalue, setupvalue
+    local islclosure, getconstants, getconstant, setconstant
+    local getconnections, getrawmetatable, hookfunction, firesignal
+    local firetouchinterest, fireproximityprompt
+    local isfile, readfile, writefile, delfile, listfiles
+    local isfolder, makefolder, delfolder
+    local request, queue_on_teleport
+    v56 = v56
+
+    -- Safe getgenv
+    local genv
+    if typeof(getgenv) == "function" then
+        genv = getgenv()
+    else
+        genv = _G
+    end
+
+    v59 = game:IsLoaded()
+    if not v59 then
+        pcall(function()
+            local hint = Instance.new("Hint")
+            hint.Text = "Waiting for the game to load"
+            hint.Parent = game:GetService("CoreGui")
+        end)
+        pcall(function()
+            game.Loaded:Wait()
+        end)
+    end
+
+    v59 = genv
+    v60 = setmetatable
+    v61 = {}
+    v62 = {}
+
+    function v63(v93, v94)
+        local v95, v96, v97, v98
+        v93 = v93
+        v95 = pcall
+        v96 = game.GetService
+        v97 = game
+        v98 = v94
+        v95, v96 = v95(v96, v97, v98)
+        v97 = v95 or v97
+        if v95 then
+            v97 = v96
+        end
+        return v97
+    end
+
+    v62.__index = v63
+    v60 = v60(v61, v62)
+    v59.Services = v60
+    Services = v59.Services
+
+    local playersService = game:GetService("Players")
+    Players = playersService
+    genv.Players = Players
+    genv.Services = Services
+
+    LocalPlayer = Players.LocalPlayer
+    if not LocalPlayer then
+        LocalPlayer = Players:WaitForChild("LocalPlayer", 10)
+    end
+    genv.LocalPlayer = LocalPlayer
+
+    -- Universal notification system
+    pcall(function()
+        loadstring([[
+            if not Notification then
+                getgenv().Notification = function(Info)
+                    if game.PlaceId == 606849621 then
+                        require(Services.ReplicatedStorage.Game.Notification).new({
+                            Text = Info.Message, Duration = Info.Duration
+                        })
+                    elseif game.PlaceId == 185655149 then
+                        require(LocalPlayer.PlayerGui.MainGUI.Scripts.NotificationHandler):CreateNotification(
+                            Info.Title, Info.DecalId, Info.Message, {Info.Button}
+                        )
+                    elseif game.PlaceId == 2753915549 then
+                        require(Services.ReplicatedStorage.Notification).new(
+                            Info.Message, Info.Duration
+                        ):Display()
+                    elseif game.PlaceId == 292439477 then
+                        if MessageWaiting then return end
+                        if not PF_Notify or not PF_Deployed then
+                            for I, V in pairs(getgc(true)) do
+                                if type(V) == "table" then
+                                    if rawget(V, "customaward") then
+                                        PF_Notify = V
+                                    elseif rawget(V, "isdeployed") then
+                                        PF_Deployed = V.isdeployed
+                                    end
+                                end
+                                if PF_Notify and PF_Deployed then break end
+                            end
+                        end
+                        MessageWaiting = true
+                        repeat wait() until PF_Deployed()
+                        PF_Notify:customaward(Info.Message)
+                        MessageWaiting = false
+                    else
+                        game:GetService("StarterGui"):SetCore("SendNotification", {
+                            Title = Info.Title,
+                            Text = Info.Message,
+                            Duration = Info.Duration,
+                            Icon = "rbxassetid://" .. tostring(Info.DecalId)
+                        })
+                    end
+                end
+                getgenv().LogoId = 6871461731
+            end
+        ]])()
+    end)
+
+    if typeof(Notification) ~= "function" then
+        genv.Notification = function() end
+    end
+    if not genv.LogoId then
+        genv.LogoId = 6871461731
+    end
+
+    -- Safe accessors
+    local function safeDebug(name)
+        if type(debug) ~= "table" then return nil end
+        local ok, val = pcall(function()
+            return debug[name]
+        end)
+        if ok and val ~= nil then return val end
+        return nil
+    end
+
+    local function safeGlobal(name)
+        local ok, val = pcall(function()
+            return _G[name]
+        end)
+        if ok and val ~= nil then return val end
+        return nil
+    end
+
+    v59 = {}
+    v60 = {}
+    MissingFuncs = v60
+    NewDebugLib = v59
+
+    traceback = safeGlobal("traceback") or safeDebug("traceback") or ""
+    NewDebugLib.traceback = traceback
+
+    getgc = safeGlobal("getgc") or safeGlobal("get_gc_objects") or ""
+    NewDebugLib.getgc = getgc
+
+    getreg = safeGlobal("getreg") or safeDebug("getregistry") or ""
+    NewDebugLib.getreg = getreg
+
+    getinfo = safeGlobal("getinfo") or safeDebug("getinfo") or ""
+    NewDebugLib.getinfo = getinfo
+
+    getfenv = safeGlobal("getfenv") or safeDebug("getfenv") or ""
+    NewDebugLib.getfenv = getfenv
+
+    getsenv = safeGlobal("getsenv") or safeDebug("getsenv") or ""
+    NewDebugLib.getsenv = getsenv
+
+    getrenv = safeGlobal("getrenv") or safeDebug("getrenv") or ""
+    NewDebugLib.getrenv = getrenv
+
+    getprotos = safeGlobal("getprotos") or safeDebug("getprotos") or ""
+    NewDebugLib.getprotos = getprotos
+
+    getproto = safeGlobal("getproto") or safeDebug("getproto") or ""
+    NewDebugLib.getproto = getproto
+
+    setproto = safeGlobal("setproto") or safeDebug("setproto") or ""
+    NewDebugLib.setproto = setproto
+
+    getupvalues = safeGlobal("getupvalues") or safeDebug("getupvalues") or ""
+    NewDebugLib.getupvalues = getupvalues
+
+    getupvalue = safeGlobal("getupvalue") or safeDebug("getupvalue") or ""
+    NewDebugLib.getupvalue = getupvalue
+
+    setupvalue = safeGlobal("setupvalue") or safeDebug("setupvalue") or ""
+    NewDebugLib.setupvalue = setupvalue
+
+    islclosure = safeGlobal("islclosure") or safeDebug("islclosure") or ""
+    NewDebugLib.islclosure = islclosure
+
+    getconstants = safeGlobal("getconstants") or safeDebug("getconstants") or ""
+    NewDebugLib.getconstants = getconstants
+
+    getconstant = safeGlobal("getconstant") or safeDebug("getconstant") or ""
+    NewDebugLib.getconstant = getconstant
+
+    setconstant = safeGlobal("setconstant") or safeDebug("setconstant") or ""
+    NewDebugLib.setconstant = setconstant
+
+    getconnections = safeGlobal("getconnections") or safeDebug("getconnections") or ""
+    NewDebugLib.getconnections = getconnections
+
+    getrawmetatable = safeGlobal("getrawmetatable") or safeDebug("getmetatable") or ""
+    NewDebugLib.getrawmetatable = getrawmetatable
+
+    hookfunction = safeGlobal("hookfunc") or safeGlobal("hookfunction") or ""
+    NewDebugLib.hookfunction = hookfunction
+
+    firesignal = safeGlobal("firesignal") or safeDebug("firesignal") or ""
+    NewDebugLib.firesignal = firesignal
+
+    firetouchinterest = safeGlobal("firetouchinterest") or ""
+    NewDebugLib.firetouchinterest = firetouchinterest
+
+    fireproximityprompt = safeGlobal("fireproximityprompt") or ""
+    NewDebugLib.fireproximityprompt = fireproximityprompt
+
+    -- Do NOT overwrite the builtin `require`; store in NewDebugLib only
+    local requireFn = safeGlobal("require")
+    NewDebugLib.require = requireFn or ""
+
+    -- Do NOT overwrite the builtin `type`; store typeof separately
+    local typeofFn = safeGlobal("typeof") or type
+    NewDebugLib.type = typeofFn
+
+    isfile = safeGlobal("isfile") or ""
+    NewDebugLib.isfile = isfile
+
+    readfile = safeGlobal("readfile") or ""
+    NewDebugLib.readfile = readfile
+
+    writefile = safeGlobal("writefile") or ""
+    NewDebugLib.writefile = writefile
+
+    delfile = safeGlobal("delfile") or ""
+    NewDebugLib.delfile = delfile
+
+    listfiles = safeGlobal("listfiles") or ""
+    NewDebugLib.listfiles = listfiles
+
+    isfolder = safeGlobal("isfolder") or ""
+    NewDebugLib.isfolder = isfolder
+
+    makefolder = safeGlobal("makefolder") or ""
+    NewDebugLib.makefolder = makefolder
+
+    delfolder = safeGlobal("delfolder") or delfile or ""
+    NewDebugLib.delfolder = delfolder
+
+    local synLib = safeGlobal("syn")
+    request = (synLib and synLib.request) or safeGlobal("request") or safeGlobal("http_request") or ""
+    NewDebugLib.request = request
+
+    queue_on_teleport = (synLib and synLib.queue_on_teleport) or safeGlobal("queue_on_teleport") or ""
+    NewDebugLib.queue_on_teleport = queue_on_teleport
+
+    for v62, v63 in pairs(NewDebugLib) do
+        if v63 == "" then
+            table.insert(MissingFuncs, v62)
+        end
+    end
+
+    if #MissingFuncs > 0 then
+        pcall(function()
+            Notification({
+                Title = "Aloha Scripts",
+                Message = "Missing functions: " .. table.concat(MissingFuncs, ", "),
+                Duration = 20,
+                DecalId = genv.LogoId
+            })
+        end)
+        warn("Aloha Scripts: missing functions: " .. table.concat(MissingFuncs, ", "))
+    end
+
+    if genv.AlohaScripts_Loaded then
+        pcall(function()
+            Notification({
+                Title = "Aloha Scripts",
+                Message = "Script already executed!",
+                DecalId = genv.LogoId
+            })
+        end)
+        warn("Aloha Scripts: already executed")
+        return
+    else
+        genv.AlohaScripts_Loaded = true
+    end
+
+    -- ============================================================
+    -- WHITELIST REMOVED — always premium
+    -- ============================================================
+    Whitelisted = true
+    PremiumNotif = true
+
+    -- ============================================================
+    -- Safe place metadata helpers
+    -- ============================================================
+    local function getPlaceName()
+        local ok, info = pcall(function()
+            return Services.MarketplaceService:GetProductInfo(game.PlaceId)
+        end)
+        if ok and info and info.Name then return info.Name end
+        return "Loading..."
+    end
+
+    local function getPlaceIcon()
+        local ok, info = pcall(function()
+            return Services.MarketplaceService:GetProductInfo(game.PlaceId)
+        end)
+        if ok and info and info.IconImageAssetId then return info.IconImageAssetId end
+        return 0
+    end
+
+    -- ============================================================
+    -- GUI CREATION (Loading Screen)
+    -- ============================================================
+    v59 = {}
+    v60 = Instance.new("ScreenGui")
+    v59.ScreenGui = v60
+    v59.ScreenGui.Name = "Loading"
+    v59.ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Global
+
+    local isStudio = false
+    pcall(function()
+        isStudio = Services.RunService:IsStudio()
+    end)
+
+    local parented = false
+    if isStudio then
+        pcall(function()
+            v59.ScreenGui.Parent = LocalPlayer:WaitForChild("PlayerGui")
+            parented = true
+        end)
+    end
+    if not parented then
+        local okCore = pcall(function()
+            v59.ScreenGui.Parent = game.CoreGui
+            parented = true
+        end)
+        if not okCore then
+            pcall(function()
+                v59.ScreenGui.Parent = LocalPlayer:WaitForChild("PlayerGui")
+                parented = true
+            end)
+        end
+    end
+    if not parented then
+        warn("Aloha Scripts: could not parent ScreenGui")
+        return
+    end
+
+    v60 = Instance.new("Frame")
+    v59.LoadingFrame = v60
+    v59.LoadingFrame.Name = "LoadingFrame"
+    v59.LoadingFrame.Parent = v59.ScreenGui
+    v59.LoadingFrame.AnchorPoint = Vector2.new(0.5, 0.5)
+    v59.LoadingFrame.Position = UDim2.new(0.5, 0, 0.5, 0)
+    v59.LoadingFrame.Size = UDim2.new(0, 0, 0, 0)
+
+    v60 = Instance.new("TextLabel")
+    v59.Title = v60
+    v59.Title.Name = "Title"
+    v59.Title.Parent = v59.LoadingFrame
+    v59.Title.AnchorPoint = Vector2.new(0.5, 0.5)
+    v59.Title.BackgroundTransparency = 1
+    v59.Title.Position = UDim2.new(0.5, 0, 0.125, 0)
+    v59.Title.Size = UDim2.new(0.75, 0, 0.15, 0)
+    v59.Title.Font = Enum.Font.SciFi
+    v59.Title.Text = v58 or getPlaceName()
+    v59.Title.TextColor3 = Color3.fromRGB(255, 255, 255)
+    v59.Title.TextScaled = true
+
+    v59.StatusImage = Instance.new("ImageLabel")
+    v59.Spinner = Instance.new("ImageLabel")
+    v59.StatusImage.Name = "StatusImage"
+    v59.StatusImage.Parent = v59.LoadingFrame
+    v59.StatusImage.AnchorPoint = Vector2.new(0.5, 0.5)
+    v59.StatusImage.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+    v59.StatusImage.BackgroundTransparency = 1
+    v59.StatusImage.Position = UDim2.new(0.5, 0, 0.475, 0)
+    v59.StatusImage.Size = UDim2.new(0.6, 0, 0.6, 0)
+    v59.StatusImage.Image = string.format("rbxassetid://%s", getPlaceIcon())
+    v59.StatusImage.ScaleType = Enum.ScaleType.Stretch
+
+    v59.Spinner.Parent = v59.StatusImage
+    v59.Spinner.AnchorPoint = Vector2.new(0.5, 0.5)
+    v59.Spinner.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+    v59.Spinner.BackgroundTransparency = 1
+    v59.Spinner.Position = UDim2.new(0.875, 0, 0.875, 0)
+    v59.Spinner.Size = UDim2.new(0.25, 0, 0.25, 0)
+    v59.Spinner.ImageTransparency = 1
+    v59.Spinner.Image = "rbxassetid://4335476290"
+    v59.Spinner.ScaleType = Enum.ScaleType.Fit
+
+    v60 = Instance.new("TextLabel")
+    v59.StatusText = v60
+    v59.StatusText.Name = "StatusText"
+    v59.StatusText.Parent = v59.LoadingFrame
+    v59.StatusText.AnchorPoint = Vector2.new(0.5, 0)
+    v59.StatusText.BackgroundTransparency = 1
+    v59.StatusText.Position = UDim2.new(0.5, 0, 0.775, 0)
+    v59.StatusText.Size = UDim2.new(0.55, 0, 0.0775, 0)
+    v59.StatusText.TextTransparency = 1
+    v59.StatusText.Font = Enum.Font.SciFi
+    v59.StatusText.Text = v56
+    v59.StatusText.TextColor3 = Color3.fromRGB(255, 255, 255)
+    v59.StatusText.TextScaled = true
+    v59.StatusText.TextSize = 14
+    v59.StatusText.TextWrapped = true
+
+    v59.Bar = Instance.new("Frame")
+    v59.Fill = Instance.new("Frame")
+    v59.Cover = Instance.new("Frame")
+
+    v59.Bar.Name = "Bar"
+    v59.Bar.Parent = v59.LoadingFrame
+    v59.Bar.AnchorPoint = Vector2.new(0.5, 0)
+    v59.Bar.BackgroundColor3 = Color3.fromRGB(10, 10, 10)
+    v59.Bar.Position = UDim2.new(0.5, 0, 0.875, 0)
+    v59.Bar.Size = UDim2.new(0.75, 0, 0.025, 0)
+    v59.Bar.BackgroundTransparency = 1
+
+    v59.Fill.Name = "Fill"
+    v59.Fill.Parent = v59.Bar
+    v59.Fill.AnchorPoint = Vector2.new(0, 0.5)
+    v59.Fill.BackgroundColor3 = Color3.fromRGB(0, 255, 0)
+    v59.Fill.Position = UDim2.new(0, 0, 0.5, 0)
+    v59.Fill.Size = UDim2.new(v57, 0, 1, 0)
+    v59.Fill.BackgroundTransparency = 1
+
+    v59.Cover.Name = "Cover"
+    v59.Cover.Parent = v59.LoadingFrame
+    v59.Cover.AnchorPoint = Vector2.new(0.5, 0.5)
+    v59.Cover.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+    v59.Cover.Position = UDim2.new(0.499800801, 0, 0.5, 0)
+    v59.Cover.Size = UDim2.new(1, 0, 1, 0)
+    v59.Cover.ZIndex = 2
+
+    Instance.new("UIAspectRatioConstraint", v59.LoadingFrame).AspectRatio = 0.855
+    Instance.new("UICorner", v59.LoadingFrame).CornerRadius = UDim.new(0.1, 0)
+    Instance.new("UIGradient", v59.LoadingFrame).Color = ColorSequence.new({
+        ColorSequenceKeypoint.new(0, Color3.fromRGB(10, 10, 10)),
+        ColorSequenceKeypoint.new(1, Color3.fromRGB(50, 50, 50))
+    })
+    Instance.new("UIGradient", v59.LoadingFrame).Transparency = NumberSequence.new({
+        NumberSequenceKeypoint.new(0, 1),
+        NumberSequenceKeypoint.new(1, 1)
+    })
+    Instance.new("UIGradient", v59.LoadingFrame).Rotation = 90
+
+    Instance.new("UIAspectRatioConstraint", v59.StatusImage)
+    Instance.new("UIAspectRatioConstraint", v59.Cover).AspectRatio = 0.855
+    Instance.new("UICorner", v59.StatusImage).CornerRadius = UDim.new(0, 8)
+    Instance.new("UICorner", v59.Bar).CornerRadius = UDim.new(1, 0)
+    Instance.new("UICorner", v59.Fill).CornerRadius = UDim.new(1, 0)
+    Instance.new("UICorner", v59.Cover).CornerRadius = UDim.new(0.1, 0)
+
+    v59.LoadingFrame:TweenSize(
+        UDim2.new(0.4, 0, 0.4, 0),
+        Enum.EasingDirection.Out,
+        Enum.EasingStyle.Quart,
+        1.5
+    )
+    wait(1.5)
+
+    local coverTween = Services.TweenService:Create(
+        v59.Cover,
+        TweenInfo.new(0.5, Enum.EasingStyle.Circular, Enum.EasingDirection.In),
+        {BackgroundTransparency = 1}
+    )
+    v59.LoadingFrame.UIGradient.Transparency = NumberSequence.new({
+        NumberSequenceKeypoint.new(0, 0),
+        NumberSequenceKeypoint.new(1, 0)
+    })
+    coverTween:Play()
+    coverTween.Completed:Wait()
+    wait(0.5)
+
+    v59.FinishedLoading = false
+
+    function v59.Spin(self, v94)
+        local v95, v96, v97, v98, v99, v100
+        v95 = Services.TweenService
+        v96 = v95
+        v95 = v95.Create
+        v97 = v59.Spinner
+        v98 = TweenInfo.new(1.5, Enum.EasingStyle.Back)
+        v99 = {}
+        v100 = v59.Spinner.Rotation
+        v100 = v100 + 360
+        v99.Rotation = v100
+        v95 = v95(v96, v97, v98, v99)
+        v97 = v95
+        v96 = v95.Play
+        v96()
+        if v94 then
+            v96 = v95.Completed
+            v97 = v96
+            v96 = v96.Wait
+            v96()
+            v96 = v59.Spinner
+            v96.Rotation = 0
+        else
+            v96 = coroutine.wrap(function()
+                local v101, v102
+                v101 = v95.Completed
+                v102 = v101
+                v101 = v101.Wait
+                v101()
+                v101 = v59.Spinner
+                v101.Rotation = 0
+                return
+            end)
+            v96()
+        end
+        return v95
+    end
+
+    function v59.Update(self, v94, v103, v104)
+        local v97, v98, v99, v100, v105, v106, v107, v108, v109, v110, v111
+        v97 = 1
+        if v104 then
+            v98 = v104.Speed
+            if v98 then
+                v97 = v104.Speed
+            end
+        end
+
+        v59.StatusText.Text = v94
+
+        Services.TweenService:Create(
+            v59.StatusImage,
+            TweenInfo.new(0.25, Enum.EasingStyle.Sine),
+            {Size = UDim2.new(0.65, 0, 0.65, 0)}
+        ):Play()
+
+        local fillTween = Services.TweenService:Create(
+            v59.Fill,
+            TweenInfo.new(v97, Enum.EasingStyle.Back),
+            {Size = UDim2.new(v103, 0, 1, 0)}
+        )
+        fillTween:Play()
+        fillTween.Completed:Wait()
+
+        Services.TweenService:Create(
+            v59.StatusImage,
+            TweenInfo.new(0.25, Enum.EasingStyle.Sine),
+            {Size = UDim2.new(0.6, 0, 0.6, 0)}
+        ):Play()
+
+        wait(0.1)
+        return
+    end
+
+    function v59.Complete(self)
+        local v113, v95, v96, v97, v98, v99, v100, v105, v106, v107
+        v59.FinishedLoading = true
+
+        Services.TweenService:Create(
+            v59.Title,
+            TweenInfo.new(0.25),
+            {TextColor3 = Color3.new(0, 1, 0)}
+        ):Play()
+
+        Services.TweenService:Create(
+            v59.StatusText,
+            TweenInfo.new(0.25),
+            {TextColor3 = Color3.new(0, 1, 0)}
+        ):Play()
+
+        v59.Spinner.Rotation = 0
+        v59:Spin(false)
+
+        Services.TweenService:Create(
+            v59.Spinner,
+            TweenInfo.new(0.25),
+            {ImageColor3 = Color3.new(0, 1, 0)}
+        ):Play()
+
+        v59.Spinner.ImageRectOffset = Vector2.new(284, 924)
+        v59.Spinner.ImageRectSize = Vector2.new(36, 36)
+        v59.Spinner.Image = "rbxassetid://3926305904"
+
+        v59:Update("Loading Complete!", 1)
+        wait(2.5)
+
+        local slideTween = Services.TweenService:Create(
+            v59.LoadingFrame,
+            TweenInfo.new(0.75, Enum.EasingStyle.Sine),
+            {
+                Position = UDim2.new(0.5, 0, 1, 0),
+                AnchorPoint = Vector2.new(0.5, 0)
+            }
+        )
+        slideTween:Play()
+        slideTween.Completed:Wait()
+
+        v59.ScreenGui:Destroy()
+
+        pcall(function()
+            Notification({
+                Title = "Aloha Scripts",
+                Message = PremiumNotif and "Welcome to Aloha Scripts\nPremiumUser!" or "Welcome to Aloha Scripts!",
+                Duration = 7,
+                DecalId = genv.LogoId
+            })
+        end)
+        return
+    end
+
+    coroutine.wrap(function()
+        repeat
+            v59:Spin(true)
+            wait(0.25)
+        until v59.FinishedLoading == true
+    end)()
+
+    -- ============================================================
+    -- WHITELIST REMOVED — auto-skip straight to premium
+    -- ============================================================
+    local function runAutoComplete()
+        v59:Update("Verifying...", 0.5)
+        wait(0.25)
+        v59:Update("Premium Access Granted", 1)
+        wait(0.25)
+        v59:Complete()
+    end
+
+    if typeof(task) == "table" and typeof(task.spawn) == "function" then
+        task.spawn(runAutoComplete)
+    else
+        coroutine.wrap(runAutoComplete)()
+    end
+
+    return v59
+end
+
+v5.new = v6
+return v5
